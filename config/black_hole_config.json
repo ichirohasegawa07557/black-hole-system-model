@@ -1,0 +1,10 @@
+{
+  "mass": 1.0,
+  "G": 1.0,
+  "c": 1.0,
+  "name": "Schwarzschild_M1",
+  "gravitational_radius": 1.0,
+  "event_horizon_radius": 2.0,
+  "photon_sphere_radius": 3.0,
+  "isco_radius": 6.0
+}
