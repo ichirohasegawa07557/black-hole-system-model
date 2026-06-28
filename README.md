@@ -172,15 +172,3 @@ results/c_orbit_path.png
 This is an educational visualization project, not a full general-relativistic ray tracer.
 
 It uses a Schwarzschild-style black hole model and a pseudo-relativistic potential that captures important qualitative features such as a horizon, photon sphere, ISCO, precessing orbits, and plunging trajectories.
-
-## Suggested GitHub repository name
-
-```text
-black-hole-system-model-lab
-```
-
-## Suggested description
-
-```text
-A black-hole-first simulation project with Python/C orbit integration and accretion-disk animations.
-```
